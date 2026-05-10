@@ -1,0 +1,45 @@
+{
+  "name": "ai-chat-bot",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "@types/bcryptjs": "^3.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@vueuse/core": "^14.3.0",
+    "@vueuse/nuxt": "^14.3.0",
+    "bcryptjs": "^3.0.3",
+    "bullmq": "^5.76.6",
+    "cookie": "^1.1.1",
+    "eventemitter2": "^6.4.9",
+    "ioredis": "^5.10.1",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-vue-next": "^1.0.0",
+    "mongoose": "^9.6.2",
+    "nuxt": "^4.4.4",
+    "openai": "^6.37.0",
+    "pinia": "^3.0.4",
+    "redis": "^5.12.1",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3",
+    "vue": "^3.5.33",
+    "vue-router": "^5.0.6",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/cookie": "^1.0.0",
+    "@types/eventemitter2": "^4.1.2",
+    "@types/node": "^25.6.2",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^6.0.3"
+  }
+}
