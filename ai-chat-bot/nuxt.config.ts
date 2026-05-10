@@ -11,7 +11,9 @@ export default defineNuxtConfig({
     public: {},
   },
 
- 
+// nitro: {
+//     plugins: ["~/server/plugins/mongodb.ts"],
+//   },
   
   // Auto-imports for server utils
   imports: {
